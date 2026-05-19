@@ -1,0 +1,5 @@
+{
+  "input_file": "INPUTFILE",
+  "input_format": "CSV OU XLSX",
+  "output_format": "xlsx OU csv"
+}
